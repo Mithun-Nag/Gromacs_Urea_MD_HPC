@@ -24,7 +24,7 @@ the workflow can be easily adapted to **other HPC clusters** or even a **local G
 
 ## 📂 Repository Contents  
 
-- **Protein_Solvated_MD_Workflow.ipynb** – Main Jupyter Notebook workflow  
+- **Urea_Protein_Solvated_MD_Workflow.ipynb** – Main Jupyter Notebook workflow  
 - **3PRG_model.pdb** – Example protein structure  
 - Auto-generated `.mdp` parameter files  
 - Auto-generated SLURM job scripts for HPC submission  
